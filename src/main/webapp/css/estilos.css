@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+th {
+    background: #065A82;
+    color: white;
+}
+
+form {
+    margin: 1rem 0;
+}
+
+input[type="text"], select {
+    padding: 6px 10px;
+    margin-right: 8px;
+}
+
+button {
+    padding: 6px 14px;
+    background: #065A82;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #054a6e;
+}
+
+a {
+    color: #065A82;
+    text-decoration: none;
+}
