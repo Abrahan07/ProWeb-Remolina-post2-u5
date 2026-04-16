@@ -23,6 +23,8 @@ public class CatalogoServlet extends HttpServlet {
                 new Producto(5, "Audífonos Sony",   "Audio",         180000, 15),
                 new Producto(6, "Webcam HD",        "Periféricos",    95000, 12)
         ));
+        // Registrar en contexto para que CarritoServlet pueda acceder
+        getServletContext().setAttribute("catalogoServlet", this);
     }
 
     // Método público para que CarritoServlet pueda acceder al catálogo
@@ -56,4 +58,6 @@ public class CatalogoServlet extends HttpServlet {
         req.getRequestDispatcher("/WEB-INF/views/catalogo.jsp")
                 .forward(req, resp);
     }
+
+
 }
